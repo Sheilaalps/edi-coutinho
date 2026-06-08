@@ -54,7 +54,7 @@ export const Hero = () => {
         }} />
 
         <span style={{ 
-          color: 'var(--text)', 
+          color: '#242323', 
           fontSize: '11px', 
           letterSpacing: '0.6em', 
           textTransform: 'uppercase', 
@@ -64,7 +64,7 @@ export const Hero = () => {
           Curadoria de Imagem
         </span>
         <h1 style={{ 
-          color: 'var(--text-h)', 
+          color: '#444444', 
           marginBottom: '2rem' 
         }}>
           A estética do seu <br /> 
