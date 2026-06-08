@@ -1,0 +1,224 @@
+/* Importação de fontes para o toque Premium */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap');
+
+:root {
+  --text: #57534e; /* Stone 600 */
+  --text-h: #1c1917; /* Stone 900 */
+  --bg: #fff;
+  --border: #f5f5f4; /* Stone 100 */
+  --code-bg: #f4f3ec;
+  --accent: #b45309; /* Amber 700 para o "dourado" */
+  --accent-bg: rgba(180, 83, 9, 0.05);
+  --accent-border: rgba(180, 83, 9, 0.2);
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: 'Inter', system-ui, sans-serif;
+  --heading: 'Playfair Display', serif;
+  --mono: ui-monospace, Consolas, monospace;
+  --white-premium: #ffffff;
+
+  font: 16px/1.6 var(--sans);
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background-color: var(--white-premium);
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+footer {
+  background-color: var(--white-premium);
+  padding: 80px 20px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+
+footer p {
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #a8a29e;
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: clamp(2.2rem, 7vw, 4.2rem);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin-bottom: 2rem;
+}
+
+h2 {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  letter-spacing: -0.24px;
+  margin: 0 0 1.5rem;
+}
+
+p {
+  margin: 0;
+  color: var(--text);
+  font-weight: 300;
+}
+
+/* Animação de entrada sofisticada */
+@keyframes revealUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Melhorias de Responsividade Global */
+@media (max-width: 768px) {
+  .section-premium {
+    padding: 80px 0;
+  }
+
+  h1 {
+    font-size: clamp(1.8rem, 10vw, 2.8rem);
+    margin-bottom: 1.5rem;
+  }
+
+  .header-nav {
+    display: none !important; /* Esconde nav no mobile para um look clean */
+  }
+
+  .grid-2-responsive {
+    grid-template-columns: 1fr !important;
+    gap: 3rem !important;
+  }
+
+  .form-inputs-responsive {
+    grid-template-columns: 1fr !important;
+  }
+  
+  .container {
+    padding: 0 1.5rem;
+  }
+}
+
+/* Helpers de Visibilidade Responsiva */
+@media (min-width: 1024px) {
+  .mobile-only { display: none !important; }
+}
+
+@media (max-width: 1023px) {
+  .desktop-only { display: none !important; }
+}
+
+/* Utility Classes (Substituindo Tailwind) */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section-premium {
+  padding: 120px 0;
+  background: var(--white-premium);
+}
+
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.grid-2-responsive {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 4rem;
+}
+
+.btn-premium {
+  background: var(--text-h);
+  color: white;
+  border: none;
+  padding: 1rem 2.5rem;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-premium:hover {
+  background: var(--accent);
+  transform: translateY(-2px);
+}
+
+/* Video Background Styles */
+.video-bg-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.video-bg-container::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  /* Gradiente branco sutil na base e na esquerda para garantir a leitura do texto */
+  background: 
+    linear-gradient(to top, rgba(255, 255, 255, 0.7) 0%, rgba(255, 255, 255, 0) 50%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.7) 0%, rgba(255, 255, 255, 0.096)589) 50%);
+  z-index: 1;
+}
+
+.video-bg-content {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  background: #fdfdfd;
+  font-family: var(--sans);
+  margin-bottom: 1rem;
+  box-sizing: border-box;
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
