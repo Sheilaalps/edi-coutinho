@@ -61,8 +61,7 @@ export const Hero = () => {
           display: 'block', 
           marginBottom: '1rem' 
         }}>
-          Glow up, Moda Comfy 
-          & Rotina Fitness
+          Glow up, Moda Comfy <br /> & Rotina Fitness
         </span>
         <h1 style={{ 
           color: '#444444', 
