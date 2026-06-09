@@ -61,7 +61,8 @@ export const Hero = () => {
           display: 'block', 
           marginBottom: '1rem' 
         }}>
-          Curadoria de Imagem
+          Glow up, Moda Comfy 
+          & Rotina Fitness
         </span>
         <h1 style={{ 
           color: '#444444', 
